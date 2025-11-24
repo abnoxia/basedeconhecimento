@@ -1,0 +1,339 @@
+[
+  {
+    "nome": "Blues",
+    "descricao": " Caracteriza-se por letras que abordam problemas sociais, a forma de chamada e resposta, e a escala de blues com notas características (blue notes)",
+    "data_criacao": "1890",
+    "link": "https://pt.wikipedia.org/wiki/Blues"
+  },
+  {
+    "nome": "Rock",
+    "descricao": " Surgiu nos Estados Unidos como uma mistura de gêneros musicais como o blues, Rhythm and Blues (R&B) e a música country",
+    "data_criacao": "1950",
+    "link": "https://pt.wikipedia.org/wiki/Rock"
+  },
+  {
+    "nome": "Jazz",
+    "descricao": "Originou-se de comunidades afro-americanas em Nova Orleans, EUA, caracterizado pela improvisação e notas de swing.",
+    "data_criacao": "1890",
+    "link": "https://pt.wikipedia.org/wiki/Jazz"
+  },
+  {
+    "nome": "Samba",
+    "descricao": "Gênero musical brasileiro com raízes africanas, conhecido por seu ritmo sincopado e dança contagiante.",
+    "data_criacao": "1910",
+    "link": "https://pt.wikipedia.org/wiki/Samba"
+  },
+  {
+    "nome": "Hip Hop",
+    "descricao": "Movimento cultural que surgiu no Bronx, Nova York, e engloba música (rap), dança (breakdance) e arte (graffiti).",
+    "data_criacao": "1970",
+    "link": "https://pt.wikipedia.org/wiki/Hip_hop"
+  },
+  {
+    "nome": "Pop",
+    "descricao": "Música popular que geralmente visa apelo comercial, com melodias cativantes e produção refinada.",
+    "data_criacao": "1950",
+    "link": "https://pt.wikipedia.org/wiki/M%C3%BAsica_pop"
+  },
+  {
+    "nome": "Reggae",
+    "descricao": "Música jamaicana caracterizada por um ritmo sincopado distinto e acentuação no contratempo (skank), frequentemente associada a mensagens sociais e espirituais.",
+    "data_criacao": "1960s",
+    "link": "https://pt.wikipedia.org/wiki/Reggae",
+    "tags": [
+      "Jamaica",
+      "Ritmo",
+      "Contratempo",
+      "Roots",
+      "Ska"
+    ]
+  },
+  {
+    "nome": "Heavy Metal",
+    "descricao": "Gênero de música com guitarras distorcidas e amplificadas, ritmos enfáticos e andamentos rápidos, evoluído do hard rock e blues-rock.",
+    "data_criacao": "1970s",
+    "link": "https://pt.wikipedia.org/wiki/Heavy_metal",
+    "tags": [
+      "Guitarra",
+      "Distorção",
+      "Potência",
+      "Gênero-Mãe"
+    ]
+  },
+  {
+    "nome": "Dubstep",
+    "descricao": "Gênero de música eletrônica de dança britânica, conhecido por linhas de baixo profundas (subfrequências) e batidas sincopadas com poucas variações de tempo.",
+    "data_criacao": "2000s",
+    "link": "https://pt.wikipedia.org/wiki/Dubstep",
+    "tags": [
+      "Eletrônica",
+      "Bass",
+      "UK Garage",
+      "Subgênero"
+    ]
+  },
+  {
+    "nome": "Trance",
+    "descricao": "Subgênero de música eletrônica focado em batidas repetitivas, construções melódicas climáticas e uma sensação hipnótica para o ouvinte.",
+    "data_criacao": "1990s",
+    "link": "https://pt.wikipedia.org/wiki/Trance",
+    "tags": [
+      "EDM",
+      "Melodia",
+      "Sintetizador",
+      "Energia"
+    ]
+  },
+  {
+    "nome": "Gospel",
+    "descricao": "Música religiosa cristã, geralmente caracterizada por vocais potentes, harmonias corais intensas e influências do spiritual e do blues.",
+    "data_criacao": "1930s",
+    "link": "https://pt.wikipedia.org/wiki/Gospel",
+    "tags": [
+      "Religioso",
+      "Vocal",
+      "Coral",
+      "Espiritual"
+    ]
+  },
+  {
+    "nome": "Bossa Nova",
+    "descricao": "Estilo brasileiro suave, derivado do samba, caracterizado por harmonias complexas, letras poéticas e um ritmo de violão delicado e sutil.",
+    "data_criacao": "1950s",
+    "link": "https://pt.wikipedia.org/wiki/Bossa_nova",
+    "tags": [
+      "Brasil",
+      "Samba",
+      "Harmonia",
+      "Violão"
+    ]
+  },
+  {
+    "nome": "Grunge",
+    "descricao": "Subgênero do Rock Alternativo que combina Punk e Heavy Metal, conhecido por guitarras sujas, andamentos lentos e letras introspectivas/apáticas.",
+    "data_criacao": "1990s",
+    "link": "https://pt.wikipedia.org/wiki/Grunge",
+    "tags": [
+      "Alternativo",
+      "Seattle",
+      "Distortido",
+      "Punk"
+    ]
+  },
+  {
+    "nome": "Ska",
+    "descricao": "Gênero jamaicano precursor do Reggae, caracterizado pelo ritmo rápido e por acentuações muito marcadas no contratempo, impulsionado por metais.",
+    "data_criacao": "1950s",
+    "link": "https://pt.wikipedia.org/wiki/Ska",
+    "tags": [
+      "Ritmo",
+      "Jamaica",
+      "Off-beat",
+      "Metais"
+    ]
+  },
+  {
+    "nome": "Afrobeats",
+    "descricao": "Termo guarda-chuva para a música popular rítmica contemporânea da África Ocidental, combinando influências de Funk, Dancehall e R&B.",
+    "data_criacao": "2000s",
+    "link": "https://pt.wikipedia.org/wiki/Afrobeats",
+    "tags": [
+      "África",
+      "Dance",
+      "Ritmo",
+      "Global"
+    ]
+  },
+  {
+    "nome": "Fado",
+    "descricao": "Gênero musical português frequentemente associado a temas de melancolia, saudade e destino. Tradicionalmente acompanhado por guitarra portuguesa.",
+    "data_criacao": "1820s",
+    "link": "https://pt.wikipedia.org/wiki/Fado",
+    "tags": [
+      "Portugal",
+      "Vocal",
+      "Melancolia",
+      "Acústico"
+    ]
+  },
+  {
+    "nome": "K-Pop",
+    "descricao": "Música popular sul-coreana caracterizada por produção de alta qualidade, mistura de gêneros, coreografias complexas e forte apelo visual.",
+    "data_criacao": "1990s",
+    "link": "https://pt.wikipedia.org/wiki/K-pop",
+    "tags": [
+      "Coreia",
+      "Performance",
+      "Global",
+      "Dance"
+    ]
+  },
+  {
+    "nome": "Drum and Bass (DnB)",
+    "descricao": "Estilo de música eletrônica de dança rápido, com ênfase em linhas de baixo e ritmos de bateria sincopados (Breakbeat) em alto BPM (160-180).",
+    "data_criacao": "1990s",
+    "link": "https://pt.wikipedia.org/wiki/Drum_and_bass",
+    "tags": [
+      "Eletrônica",
+      "BPM Alto",
+      "Síncopa",
+      "UK"
+    ]
+  },
+  {
+    "nome": "Ambient",
+    "descricao": "Música atmosférica destinada a evocar paisagens sonoras e estados de espírito, frequentemente sem ritmo definido e focada na textura.",
+    "data_criacao": "1970s",
+    "link": "https://pt.wikipedia.org/wiki/M%C3%BAsica_ambiente",
+    "tags": [
+      "Atmosfera",
+      "Textura",
+      "Experimental",
+      "Sintetizador"
+    ]
+  },
+  {
+    "nome": "Techno",
+    "descricao": "Gênero de música eletrônica de dança originado em Detroit, caracterizado por um tempo constante de 4/4 e uso extensivo de caixas de ritmo e sintetizadores.",
+    "data_criacao": "1980s",
+    "link": "https://pt.wikipedia.org/wiki/Techno",
+    "tags": [
+      "Detroit",
+      "Eletrônica",
+      "4/4",
+      "Minimalismo"
+    ]
+  },
+  {
+    "nome": "Flamenco",
+    "descricao": "Arte espanhola que incorpora canto (cante), toque de violão (toque) e dança (baile), com fortes raízes na cultura andaluza.",
+    "data_criacao": "1770s",
+    "link": "https://pt.wikipedia.org/wiki/Flamenco",
+    "tags": [
+      "Espanha",
+      "Violão",
+      "Ritmo",
+      "Cultura"
+    ]
+  },
+  {
+    "nome": "Choro",
+    "descricao": "Gênero instrumental brasileiro, frequentemente considerado a primeira música popular urbana do Brasil, conhecido pela sua complexidade e virtuosidade.",
+    "data_criacao": "1870s",
+    "link": "https://pt.wikipedia.org/wiki/Choro",
+    "tags": [
+      "Brasil",
+      "Instrumental",
+      "Virtuosismo",
+      "Urbano"
+    ]
+  },
+  {
+    "nome": "Grime",
+    "descricao": "Gênero musical britânico que emergiu de Londres, misturando elementos de UK Garage, Dancehall e batidas rápidas, com foco no MCing.",
+    "data_criacao": "2000s",
+    "link": "https://pt.wikipedia.org/wiki/Grime",
+    "tags": [
+      "UK",
+      "Rap",
+      "Garage",
+      "Urbano"
+    ]
+  },
+  {
+    "nome": "Shoegaze",
+    "descricao": "Subgênero do Rock Alternativo caracterizado por paisagens sonoras etéreas, 'wall of sound' de guitarras distorcidas e vocais escondidos.",
+    "data_criacao": "1980s",
+    "link": "https://pt.wikipedia.org/wiki/Shoegaze",
+    "tags": [
+      "Alternativo",
+      "Efeitos",
+      "Pedais",
+      "Textura"
+    ]
+  },
+  {
+    "nome": "House",
+    "descricao": "Gênero de música eletrônica de dança nascido em Chicago, caracterizado por ritmos repetitivos em 4/4 e linhas de baixo proeminentes, ideal para discotecas.",
+    "data_criacao": "1980s",
+    "link": "https://pt.wikipedia.org/wiki/House",
+    "tags": [
+      "Chicago",
+      "Dance",
+      "4/4",
+      "Disco"
+    ]
+  },
+  {
+    "nome": "Punk",
+    "descricao": "Movimento cultural e musical caracterizado pela simplicidade, velocidade e atitude agressiva. Foca em temas de protesto e anti-establishment.",
+    "data_criacao": "1970s",
+    "link": "https://pt.wikipedia.org/wiki/Punk_rock",
+    "tags": [
+      "Contracultura",
+      "Velocidade",
+      "Agressão",
+      "Protesto"
+    ]
+  },
+  {
+    "nome": "New Wave",
+    "descricao": "Estilo que surgiu após o Punk, incorporando sintetizadores, elementos de Disco e estruturas de canções mais limpas e melódicas.",
+    "data_criacao": "1970s",
+    "link": "https://pt.wikipedia.org/wiki/New_wave",
+    "tags": [
+      "Sintetizador",
+      "Pós-Punk",
+      "Melodia",
+      "Eletrônico"
+    ]
+  },
+  {
+    "nome": "Disco",
+    "descricao": "Gênero de dança da década de 70, caracterizado por orquestração exuberante, linha de baixo proeminente e ritmo constante e pulsante em 4/4.",
+    "data_criacao": "1970s",
+    "link": "https://pt.wikipedia.org/wiki/Disco",
+    "tags": [
+      "Dança",
+      "Orquestração",
+      "Festa",
+      "Funk"
+    ]
+  },
+  {
+    "nome": "Cumbia",
+    "descricao": "Gênero e dança folclórica tradicional da Colômbia e Panamá, que se espalhou por toda a América Latina em diversas variações rítmicas.",
+    "data_criacao": "1940s",
+    "link": "https://pt.wikipedia.org/wiki/Cumbia",
+    "tags": [
+      "Colômbia",
+      "Ritmo",
+      "Folclore",
+      "Latina"
+    ]
+  },
+  {
+    "nome": "Ópera",
+    "descricao": "Forma de arte dramática e teatro na qual uma história é inteiramente ou principalmente transmitida por meio do canto e música orquestrada.",
+    "data_criacao": "1600s",
+    "link": "https://pt.wikipedia.org/wiki/%C3%93pera",
+    "tags": [
+      "Clássico",
+      "Vocal",
+      "Teatro",
+      "Orquestra"
+    ]
+  },
+  {
+    "nome": "Drone Music",
+    "descricao": "Estilo musical minimalista que enfatiza notas sustentadas ou aglomerados tonais (drones), geralmente sem melodia ou ritmo tradicionais.",
+    "data_criacao": "1960s",
+    "link": "https://pt.wikipedia.org/wiki/Drone_music",
+    "tags": [
+      "Minimalista",
+      "Sustentado",
+      "Experimental",
+      "Textura"
+    ]
+  }
+]
